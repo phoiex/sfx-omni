@@ -1,0 +1,9 @@
+numpy==2.2.6
+scipy==1.18.1
+torch==2.15.0
+transformers==5.20.2
+tokenizers==0.23.3
+onnxruntime==1.32.0
+soundfile==0.14.0
+safetensors==0.8.0
+huggingface-hub==2.4.0

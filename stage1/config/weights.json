@@ -1,0 +1,8 @@
+{
+  "official_revision": "21d75123f86c1f7ffb4bef1ea202710c4e7ebe67",
+  "official_model": "76c0ec2c3e27832fb19f886d5eb0afe37f03c5c32c4a796a7ce08cef119d2763",
+  "previous_joint_checkpoint": "8d06c589abddaa36069fa15ef0726cb7157965abe04a0d1c042e61ebeeca5c73",
+  "previous_joint_export": "5fc475746d5ae99c5482356a333c6f0dc6da34566db4f38e10b02fcd9e154851",
+  "previous_joint_export_equivalence": "01_frozen_weights/joint-1000-inference.json",
+  "synchformer": "8aff082f2df5c3bc52759db0c865c7ee772ae6400b860d1b7e90413f2defb67c"
+}

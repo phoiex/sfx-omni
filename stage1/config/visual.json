@@ -1,0 +1,26 @@
+{
+  "seed": 20261127,
+  "lr": 0.0001,
+  "weight_decay": 0.01,
+  "slow_longest_side": 448,
+  "global_pairs": 5,
+  "local_pairs": 4,
+  "local_pad_s": 0.4,
+  "max_grid_error_s": 0.025,
+  "max_new_tokens": 64,
+  "loss_weights": {
+    "ce_event": 1.0,
+    "ce_abstain": 1.0,
+    "ce_general": 1.0,
+    "onset": 1.0,
+    "activity": 1.0
+  },
+  "clip_limits": {
+    "timing": 1.0,
+    "context": 1.0,
+    "language_fast": 1.0
+  },
+  "clock_policy": "native_adjacent",
+  "timing_sync_lr": 1e-06,
+  "context_lr": 1e-05
+}

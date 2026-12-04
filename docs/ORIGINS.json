@@ -1,0 +1,61 @@
+{
+  "bank/projection.py": "3d8fdc5b1facc017e9ba1f19dfa1ffd506f33692a3a78d815c34f68886c5eaff",
+  "stage1/activity.py": "373fe3378366790f39c2bfb5a97a44be9d3bf7f78dea654f26af27b95c7e52b3",
+  "stage1/automatic_policy.py": "3323aef376a58752f2ad0f998754241bad55a3ae675ea514c1e4830b6d4f6b1c",
+  "stage1/bare_video.py": "7a0a395928187fb508cf68bab4806c7f5ac859f00e29161804564b629e47fe7c",
+  "stage1/config/visual.json": "8ba6030ed93d286587155112809a99f337b6b7fb827566265a38f4a265611d9a",
+  "stage1/config/weights.json": "119414831f4386da38522e1c74046d8661fb0d9a0e4ddd3bc71a780029b31ace",
+  "stage1/data_contract.py": "29c5af9e6117160a4c01ebab6ad8ff0b79ed4adcb0adfd6c37aef799f565a06a",
+  "stage1/entrypoints.py": "8a10e7b6c858f5a3b89287e7db1df4cb3b7e4ff8c013a475d05ed80db60e8653",
+  "stage1/epoch_order.py": "7ee5d73317be84c142fc6e474cf2680200ad11e296a8a644b0d1c6ffbfc0c8f5",
+  "stage1/features.py": "598c903a4e70b84279fda5df8e4f40ae4b110b26e7cfe3a41191e37744811b2a",
+  "stage1/features_profile.py": "b73d87ef1a159262b96fd6f63a1e0aef1167caa092e5546e550ae2f5d4213e8e",
+  "stage1/guided_builder.py": "55a4643291b9befc8eeedca04a7ef82fd4d45ffdda5858db99f7cedc8593e054",
+  "stage1/inputs.py": "b1b5f1dd40dee8c1a72c19304abf3cdfbaeac976f7800c18f688d50324e6fa01",
+  "stage1/language.py": "77c6e303a28d5b3e5f62fe534cf8935d201b88bb41fa6c44331f3478663656a3",
+  "stage1/language_policy.py": "c8d4652a4379f4fb9b9c88a0864663a357fe9d4179dcb70f37e3cf42c6efc051",
+  "stage1/legacy_core/src/fix_model.py": {
+    "source_basename": "fix_model.py",
+    "source_sha256": "172031c6d2b7f5cefa981b40b7c27661777474aaa63e32acfed6271ee1615172"
+  },
+  "stage1/legacy_core/src/gpu_runtime.py": {
+    "source_basename": "gpu_runtime.py",
+    "source_sha256": "fdbbef5f595a888d0c9c7acfd765135a900c56c9e8f88d94b59c83baa80c00a8"
+  },
+  "stage1/legacy_core/src/kernels.py": "c8b1bfd5ea1e3657e2f4ab60dcbc3ce4c47dc2b723af3e174a7f1bcaf26782bf",
+  "stage1/legacy_core/src/model.py": {
+    "source_basename": "model.py",
+    "source_sha256": "45ef32129f07d950dc60f2ad90c6024f6b013d6a624ef86b1e92d7dc3012d07d"
+  },
+  "stage1/legacy_core/src/official.py": {
+    "source_basename": "official.py",
+    "source_sha256": "e0e2b98c6ae0b68eaf8841c12b837ded3dccc58f75e91482fe5e2dd2041b0fdc"
+  },
+  "stage1/legacy_core/src/profiler_gate.py": "0f9cee3870782ce6d354de66dd29ce47e6ce6921c238491606abf29713f4e0b0",
+  "stage1/native_model.py": "5e503d9e986453c5a6f09873a8900a2a3c0c3aa382698fe506577148743e21e2",
+  "stage1/native_window_loader.py": "aedf00272340ef040b277674e1dceca8ce82860ec1e461d543d85911966abbfc",
+  "stage1/packing.py": "458c2da11daa2ff5ac6f2012e7000add4073f178110accf515482d382fecf765",
+  "stage1/protocol.py": "c64931f6d2549e828d4a49310720ec01621206cabf5a570273b72d5881b64a43",
+  "stage1/segment_pairs.py": "49f2f024cdbcb72f5253971e0926315408321f284c470203c5a1d13d2775e394",
+  "stage1/selector.py": "0f2942352f69dadaec991a2f930af0971b826e4433bfa4514078953f3f6f75d4",
+  "stage1/synch.py": "bf58a752ff7b7f9ee0785377c4b168a42ab63ad0fd6fb6095b65fd9f7bc7dea5",
+  "stage1/train_scale.py": "3a6d974fe5cc13086039666638f3c99d0e1d661ae2a8330c693891d12476da8a",
+  "stage1/训练监测.py": "38821c4ea78cc9e056e51161c33beffd622952f6c9b2094d93917eafd4d6688a",
+  "stage2/p12/configs/experiment-v1.json": "a5c9eb3f4a40af4a159325b99ba9fe00ba93a74022353bd3fa0ab9419b46d92b",
+  "stage2/p12/scripts/compare_routes.py": "1a94ca8461921acc9477949a36dc64f414cb158a70b858f9cf371fffb24c5bd2",
+  "stage2/p12/scripts/export_foundation.py": "5331b7ddd0888caa8312d901cefd3d9f6ef52958b9beb46da3339cba9d6eb6c4",
+  "stage2/p12/scripts/extract_query.py": {
+    "source_basename": "extract_query.py",
+    "source_sha256": "508275cdce83de2415d161f3e5477d2a3188eac1a62d38722c10a07b5c3f3bef"
+  },
+  "stage2/p12/scripts/import_data.py": "4f0765a06311b95360bc9488a6b87613944019d5f0c6f019a39660777f3b4621",
+  "stage2/p12/scripts/render_demo.py": "3ae3fc2720c5526bdf2d8325efe14eb7d77d53fc350d053271fb2b57fab514ef",
+  "stage2/p12/scripts/run_router.py": "2f1739518fd47934f39d8a706ed9065a4c716dfc623eddd1ec85f7e4d337ab6e",
+  "stage2/p12/scripts/score_audio_dependency.py": "2d9f030fcb0d49c4aa1c09609efdd0268e8bad9ebb4b82bd23f4306274811e70",
+  "stage2/p12/src/audio.py": "cd25de97732d2c2b79bb142bbe5b99fdbbcf3e1c42edecf33cf7d210e0e3906a",
+  "stage2/p12/src/frozen.py": "71d1be824b3a9a0727b1bff5510b5a1fd3125929be555a7b2adfcd57ddb8870e",
+  "stage2/p12/src/router.py": "820c4087a85b4f87090002f54d3cefe4336d601ac78711002c9a69c8ee59a1f7",
+  "stage2/p13/Phase2/双路检索.py": "e3058ed35e166617fc6909f2f2f601bc6f124ff7807260ef6b1b492164083a7d",
+  "stage2/p13/人类档案索引.py": "61dc2838c0adfbe2eb207d9b92cc84f222c4f211790cae5e5600464773d1d589",
+  "stage2/p13/音效库盘点.md": "48d00bb1ac9478f344f5b39b11367ed36fd0dbbc0a8bb641176786bf5b6a1fd8"
+}

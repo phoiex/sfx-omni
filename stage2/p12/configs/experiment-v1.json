@@ -1,0 +1,24 @@
+{
+  "schema": "p12-blind-router-v1",
+  "foundation_checkpoint_sha256": "8d06c589abddaa36069fa15ef0726cb7157965abe04a0d1c042e61ebeeca5c73",
+  "foundation_feature_index_sha256": "757eec1298ddf275565638fecbf4e6e126bee6cac58b18591e61d077799518b9",
+  "foundation_model_sha256": "76c0ec2c3e27832fb19f886d5eb0afe37f03c5c32c4a796a7ce08cef119d2763",
+  "seed": 20261123,
+  "k": 4,
+  "trainable_width": 256,
+  "steps": 300,
+  "batch_size": 4,
+  "benchmark_steps": 20,
+  "checkpoint_interval": 50,
+  "learning_rate": 0.0003,
+  "weight_decay": 0.01,
+  "validation_selection": "Lowest validation set-marginal NLL; ties go to earliest step.",
+  "rejection_threshold": "Calibrate on validation only; B's locked protocol governs choice and tie-breaking.",
+  "audio_sample_rate": 16000,
+  "audio_probe_gain_db": [
+    -3,
+    0,
+    3
+  ],
+  "foundation_inference_export_sha256": "5fc475746d5ae99c5482356a333c6f0dc6da34566db4f38e10b02fcd9e154851"
+}
