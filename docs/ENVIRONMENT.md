@@ -49,6 +49,8 @@ python stage1/train_scale.py resume --step 8 --run runs/local
 python stage1/train_scale.py eval --step 8 --run runs/local
 ```
 
-排程含两遍各 211 个逻辑步和各自的确定顺序。检查点保留实际权重、优化器和随机状态。继续到后续登记点时，入口核对相同运行上的帧、时钟、监督量和盲审结果；历史试验结果不能充当新运行的签核。千级原试验最终停于 16 步。
+排程含两遍各 211 个逻辑步和各自的确定顺序。检查点保留实际权重、优化器和随机状态。千级原试验最终停于 16 步。
+
+从第 8 步继续前，盲判人员须分别给零步和当前输出计数。监测的是静态留白、严格变化、动静配对、动片误判留白、完整关系、可见细节和清楚窗误弃权。开发实拍和历史 UI 混排时应隐藏端点；等审完再解盲。结果文件为 `runs/local/monitor/step-00000008.json`。字段 `candidate`、`step`、`prediction_sha256`、`baseline_sha256` 对应本次运行和两份原生预测。两份计数放在 `baseline_marks` 和 `marks` 中，键名与 [Monitor](../stage1/训练监测.py) 一致，`semantics` 保存同文件内 `semantic_gate` 的返回值。继续时程序会从原始计数重新计算停线，遇到 warning 需记录复核。历史的盲分只对应原来的权重与原话。
 
 阶段二可选 Captioner 使用独立环境，历史实现用 Transformers 源码提交 `852d7a5b531115f1ffe1fee71ddb728cf3acadff`、bitsandbytes INT8 和 qwen-omni-utils。需要测试该支线时才运行 `bash scripts/download_models.sh --captioner`。

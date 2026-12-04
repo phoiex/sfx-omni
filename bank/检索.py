@@ -11,7 +11,7 @@ sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "stage1"))
 from projection import from_prediction, project
 from index import LOCK_SHA, SoundBank, checked, normalized
-from stage2.p13.人类档案索引 import encode
+from stage2.p13.人类档案索引 import cpu_encoder, encode
 from stage2.p13.Phase2.双路检索 import orders, rrf
 
 PREFIX = "Represent this sentence for searching relevant passages: "
@@ -19,8 +19,6 @@ PREFIX = "Represent this sentence for searching relevant passages: "
 
 class QueryEncoders:
     def __init__(self, models):
-        import onnxruntime as ort
-        from tokenizers import Tokenizer
         import torch
         from transformers import ClapModel, ClapProcessor
 
@@ -29,14 +27,7 @@ class QueryEncoders:
             for filename, digest in pins[key]["files"].items():
                 checked(models / key / filename, digest)
         torch.set_num_threads(1)
-        folder = models / "bge"
-        self.tokenizer = Tokenizer.from_file(str(folder / "tokenizer.json"))
-        self.tokenizer.no_truncation()
-        self.tokenizer.enable_padding(pad_id=self.tokenizer.token_to_id("[PAD]"), pad_token="[PAD]")
-        config = ort.SessionOptions()
-        config.intra_op_num_threads = config.inter_op_num_threads = 1
-        config.execution_mode = ort.ExecutionMode.ORT_SEQUENTIAL
-        self.session = ort.InferenceSession(str(folder / "onnx/model.onnx"), config, providers=["CPUExecutionProvider"])
+        self.tokenizer, self.session = cpu_encoder(models / "bge")
         self.processor = ClapProcessor.from_pretrained(models / "clap", local_files_only=True)
         self.clap = ClapModel.from_pretrained(models / "clap", local_files_only=True).cpu().eval()
 

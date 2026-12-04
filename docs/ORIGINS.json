@@ -1,5 +1,17 @@
 {
+  "bank/index.py": {
+    "source_basename": "retrieve_v2.py",
+    "source_sha256": "0a9503ca868fcece0a4f0d073a993dfb955151da470a4d1d57d4078accd54458"
+  },
   "bank/projection.py": "3d8fdc5b1facc017e9ba1f19dfa1ffd506f33692a3a78d815c34f68886c5eaff",
+  "bank/retrieval-volumes/index.py": {
+    "source_basename": "index.py",
+    "source_sha256": "f8032a3a7bdf3706e6b8085c6ea73a8cab5edd941c782f9a673a50b55b6ea7b5"
+  },
+  "bank/检索.py": {
+    "source_basename": "检索.py",
+    "source_sha256": "3d8fdc5b1facc017e9ba1f19dfa1ffd506f33692a3a78d815c34f68886c5eaff"
+  },
   "stage1/activity.py": "373fe3378366790f39c2bfb5a97a44be9d3bf7f78dea654f26af27b95c7e52b3",
   "stage1/automatic_policy.py": "3323aef376a58752f2ad0f998754241bad55a3ae675ea514c1e4830b6d4f6b1c",
   "stage1/bare_video.py": "7a0a395928187fb508cf68bab4806c7f5ac859f00e29161804564b629e47fe7c",
@@ -57,5 +69,9 @@
   "stage2/p12/src/router.py": "820c4087a85b4f87090002f54d3cefe4336d601ac78711002c9a69c8ee59a1f7",
   "stage2/p13/Phase2/双路检索.py": "e3058ed35e166617fc6909f2f2f601bc6f124ff7807260ef6b1b492164083a7d",
   "stage2/p13/人类档案索引.py": "61dc2838c0adfbe2eb207d9b92cc84f222c4f211790cae5e5600464773d1d589",
+  "stage2/p13/千问试听.py": {
+    "source_basename": "千问试听.py",
+    "source_sha256": "a2e9545472f55a81b54b264f427fa743c9123fcdc182ef1810b09fd65f001832"
+  },
   "stage2/p13/音效库盘点.md": "48d00bb1ac9478f344f5b39b11367ed36fd0dbbc0a8bb641176786bf5b6a1fd8"
 }

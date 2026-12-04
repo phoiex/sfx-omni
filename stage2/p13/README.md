@@ -12,4 +12,6 @@
 
 [音效库盘点](音效库盘点.md) · [检索与听辨协议](Phase2/检索协议.md)
 
+自己的英文档案可用 `python stage2/p13/人类档案索引.py --passages passages.jsonl --output output/my-index` 编码。每行使用唯一 `asset_id` 和 `index_text_en`。输出保留原始记录、词元数与矩阵行号。交接库的既定排名仍以随包提供的冻结矩阵为准。
+
 `千问试听.py` 是可选的音频→文字基线，原生模式读一条 48 kHz 母带，输出描述。需要独立的 Qwen Captioner 环境和至少 36 GiB 可用显存，普通阶段一 24 GB GPU 接入可跳过。
