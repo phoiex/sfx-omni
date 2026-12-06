@@ -6,7 +6,7 @@
 
 ## 网盘资料
 
-**主交接包**用于运行阶段一模型、检索音效和复现实验。文件分批上传，下表按完整清单计，共约 13.77 GB。[打开 Google Drive 主交接包](https://drive.google.com/drive/folders/1nsqBDQwYnpp-eP-0K4DoRKL1Wy6WVnaI)
+**主交接包**用于运行阶段一模型、检索音效和复现实验。69,749 个文件共约 13.77 GB，已逐件校验。知道链接的任何人都可以在浏览器中查看和下载，无需登录或申请权限。[打开 Google Drive 主交接包](https://drive.google.com/drive/folders/1nsqBDQwYnpp-eP-0K4DoRKL1Wy6WVnaI)
 
 | 目录 | 内容 | 大小 |
 |---|---|---:|
@@ -16,7 +16,7 @@
 
 **独立确认 41** 单独授权，供独立验证使用。目录约 117 MB，含 `confirmation.jsonl` 和 41 个视频。请与训练数据分开存放。[打开 Google Drive 独立确认 41](https://drive.google.com/drive/folders/1NpVBochul7k6nNIixA3hYeIRdkfWMcxb)
 
-两个目录均需 Google Drive 读取权限。登录后如看到访问提示，可在所需目录申请权限。公开底座和编码器由 `scripts/download_models.sh` 按固定版本下载。
+公开底座和编码器由 `scripts/download_models.sh` 按固定版本下载。
 
 ## 在自己的机器上接入
 
@@ -30,7 +30,7 @@ source .venv/bin/activate
 python -m pip install -r requirements/retrieval.txt
 ```
 
-取得主交接包的读取权限后，把它的**内容**下载到 `assets/`。使用 rclone 时，将 `mydrive` 换成自己已授权的 Google Drive 连接名。下面的文件夹 ID 直接指向主交接包。
+打开主交接包，把里面的**内容**下载到 `assets/`。也可以使用下面的 rclone 命令，将 `mydrive` 换成你自己的 Google Drive 连接名。
 
 ```bash
 rclone copy 'mydrive:' ./assets --drive-root-folder-id 1nsqBDQwYnpp-eP-0K4DoRKL1Wy6WVnaI --progress
