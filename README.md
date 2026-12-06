@@ -14,7 +14,7 @@
 | `02_sfx_bank_12939/` | 12,939 条 48 kHz 音效母带、BGE 和 CLAP 检索索引及向量缓存。`ATTRIBUTION.tsv` 逐条列出作者、来源和许可 | 9.74 GB |
 | `03_video_datasets/` | `scale/` 含阶段一训练视频与排程、40 个实拍开发窗和 24 个同钟 UI 窗。`six-window/index.html` 可打开六个难例的取帧对照 | 3.72 GB |
 
-**独立确认 41** 单独授权，供独立验证使用。目录约 117 MB，含 `confirmation.jsonl` 和 41 个视频。请与训练数据分开存放。[打开 Google Drive 独立确认 41](https://drive.google.com/drive/folders/1NpVBochul7k6nNIixA3hYeIRdkfWMcxb)
+**独立确认 41** 供独立验证使用，含 `confirmation.jsonl` 和 41 个视频，共约 117 MB。知道链接的任何人都可以查看和下载，无需申请权限。请与训练数据分开存放。[打开 Google Drive 独立确认 41](https://drive.google.com/drive/folders/1NpVBochul7k6nNIixA3hYeIRdkfWMcxb)
 
 公开底座和编码器由 `scripts/download_models.sh` 按固定版本下载。
 
@@ -38,7 +38,7 @@ bash scripts/download_models.sh
 python scripts/verify_gdrive_assets.py --root assets
 ```
 
-目录应为 `assets/MANIFEST_SHA256.json`、`assets/01_frozen_weights/`、`assets/02_sfx_bank_12939/` 和 `assets/03_video_datasets/`。校验默认逐字节检查主包 69,749 个文件。独立确认资料如另获授权，请存放在仓库和主包以外，校验器可附加参数 `--confirmation-root /path/to/confirmation`。
+目录应为 `assets/MANIFEST_SHA256.json`、`assets/01_frozen_weights/`、`assets/02_sfx_bank_12939/` 和 `assets/03_video_datasets/`。校验默认逐字节检查主包 69,749 个文件。如需一并校验独立确认集，请把它存放在仓库和主包以外，并为校验命令加上 `--confirmation-root /path/to/confirmation`。
 
 ## 先跑三个可核对的结果
 
